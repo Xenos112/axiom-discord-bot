@@ -5,6 +5,7 @@ const config = {
   NIM_API_KEY: process.env.NIM_API_KEY ?? '',
   MODEL_NAME: 'openai/gpt-oss-120b',
   CONTEXT_MESSAGE_COUNT: 10,
+  STEP_COUNT: 30
 };
 
 export default config;

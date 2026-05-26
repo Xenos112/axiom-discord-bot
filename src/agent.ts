@@ -79,7 +79,7 @@ export async function handleMention(message: Message<true>) {
         },
       ],
       tools,
-      stopWhen: stepCountIs(10),
+      stopWhen: stepCountIs(config.STEP_COUNT),
     });
 
     if (result.text) {
